@@ -1,0 +1,8 @@
+{
+  "client": ["tools", "resources"],
+  "server": ["tools", "prompts"],
+  "expected_negotiated": ["tools"],
+  "allowed": "tools",
+  "rejected": "resources",
+  "rejected_before_dispatch": true
+}

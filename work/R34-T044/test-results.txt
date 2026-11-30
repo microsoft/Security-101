@@ -1,0 +1,17 @@
+R34-T044 Example and Test Results
+Client capabilities: ['resources', 'tools']
+Server capabilities: ['prompts', 'tools']
+Negotiated capabilities: ['tools']
+Dispatched: tools
+Rejected: Capability not negotiated: resources
+
+test_allowed_dispatch (test_example.TestCapabilityNegotiation.test_allowed_dispatch) ... ok
+test_empty_intersection (test_example.TestCapabilityNegotiation.test_empty_intersection) ... ok
+test_intersection (test_example.TestCapabilityNegotiation.test_intersection) ... ok
+test_prompts_rejected (test_example.TestCapabilityNegotiation.test_prompts_rejected) ... ok
+test_resources_rejected_before_dispatch (test_example.TestCapabilityNegotiation.test_resources_rejected_before_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
