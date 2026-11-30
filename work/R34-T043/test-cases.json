@@ -1,0 +1,38 @@
+{
+  "unauthorized_read": {
+    "input": {
+      "unauthorized_read": true,
+      "unauthorized_change": false,
+      "service_unavailable": false
+    },
+    "expected": ["Confidentiality"]
+  },
+  "altered_records": {
+    "input": {
+      "unauthorized_read": false,
+      "unauthorized_change": true,
+      "service_unavailable": false
+    },
+    "expected": ["Integrity"]
+  },
+  "service_outage": {
+    "input": {
+      "unauthorized_read": false,
+      "unauthorized_change": false,
+      "service_unavailable": true
+    },
+    "expected": ["Availability"]
+  },
+  "multiple_impacts": {
+    "input": {
+      "unauthorized_read": true,
+      "unauthorized_change": true,
+      "service_unavailable": true
+    },
+    "expected": [
+      "Confidentiality",
+      "Integrity",
+      "Availability"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+Python version:
+Python 3.14.6
+
+Git version:
+git version 2.54.0 (Apple Git-157)
+
+Operating system:
+Darwin Atharvs-MacBook-Pro-3.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:47:58 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6050 arm64

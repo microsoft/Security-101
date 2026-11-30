@@ -1,0 +1,30 @@
+R34-T043 - CIA Triad Verification
+=================================
+
+Program output:
+unauthorized_read: ['Confidentiality']
+altered_records: ['Integrity']
+service_outage: ['Availability']
+multiple_impacts: ['Confidentiality', 'Integrity', 'Availability']
+
+Automated test results:
+test_all_scenarios (test_example.TestCIATriad.test_all_scenarios) ... ok
+test_missing_field_raises_error (test_example.TestCIATriad.test_missing_field_raises_error) ... ok
+test_no_impacts (test_example.TestCIATriad.test_no_impacts) ... ok
+test_two_impacts (test_example.TestCIATriad.test_two_impacts) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+
+Failure-detection verification:
+A deliberately incorrect expected result was tested during development.
+The automated test suite reported FAILED (failures=1) because the actual
+classification did not match the incorrect expected classification.
+The expected result was restored, and all four tests passed again.
+
+Boundary and failure cases:
+- No CIA impacts: returns an empty list.
+- Two simultaneous impacts: returns both applicable labels.
+- Missing input field: raises KeyError, as expected.
