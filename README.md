@@ -12,7 +12,7 @@ How can a community library share opening hours without exposing private records
 
 **[Start with the study guide](./study_guide.md)** to choose a pace, try a checkpoint after each module and compare your reasoning with worked answers. You can complete the course and the library project on paper. No account, coding experience or paid tools are required.
 
-Each lesson takes about 30-60 minutes. [Go straight to the modules](#modules-overview) if you're ready to read.
+Each lesson takes about 30-60 minutes. [Go straight to the modules](#modules-overview) or check the [course changelog](./changelog.md) to see what's new since your last visit.
 
 ## Languages
 
