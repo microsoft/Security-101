@@ -20,7 +20,7 @@ from course_checks import (
 
 
 def full_course() -> list[NumberedPage]:
-    lessons_per_module = {1: 7, 2: 4, 3: 4, 4: 4, 5: 3, 6: 3, 7: 3, 8: 4}
+    lessons_per_module = {1: 7, 2: 4, 3: 4, 4: 4, 5: 3, 6: 3, 7: 3, 8: 4, 9: 4}
     pages = []
     for module, count in lessons_per_module.items():
         for lesson in range(1, count + 1):
@@ -116,13 +116,13 @@ class CourseChecksTests(unittest.TestCase):
     def test_course_shape_and_missing_navigation_links_are_detected(self):
         pages = full_course()
         self.assertEqual(page_structure_problems(pages), [])
-        without_last_quiz = [page for page in pages if page.name != "8.4 End of module quiz.md"]
-        self.assertIn("expected 32 numbered pages but found 31", page_structure_problems(without_last_quiz))
-        self.assertIn("module 8 should end with '8.3 End of module quiz.md'", page_structure_problems(without_last_quiz))
+        without_last_quiz = [page for page in pages if page.name != "9.4 End of module quiz.md"]
+        self.assertIn("expected 36 numbered pages but found 35", page_structure_problems(without_last_quiz))
+        self.assertIn("module 9 should end with '9.3 End of module quiz.md'", page_structure_problems(without_last_quiz))
 
         guide = self.write("study_guide.md", "[1.1](./1.1%20Lesson%201.md)\n")
         missing = missing_page_links(guide, pages, self.root)
-        self.assertEqual(len(missing), 31)
+        self.assertEqual(len(missing), 35)
         self.assertEqual(missing[0].suggested_link, "[1.2 Lesson 2](./1.2%20Lesson%202.md)")
 
 

@@ -1,10 +1,11 @@
 """Check that learners can navigate the English course from start to finish.
 
-The course has 32 numbered pages across 8 modules, and each module ends with
+The course has 36 numbered pages across 9 modules, and each module ends with
 an "End of module quiz" page. README.md and study_guide.md must link to every
 numbered page so nobody gets lost.
 """
 
+import re
 import unittest
 
 from course_checks import (
@@ -17,7 +18,6 @@ from course_checks import (
     numbered_pages,
     page_structure_problems,
     read_text,
-    resolve,
 )
 
 README = REPO_ROOT / "README.md"
@@ -32,7 +32,7 @@ class CourseNavigationTests(unittest.TestCase):
         cls.pages = numbered_pages()
         cls.quizzes = [page for page in cls.pages if page.is_quiz]
 
-    def test_course_has_32_numbered_pages_in_8_modules_ending_with_quizzes(self):
+    def test_course_has_36_numbered_pages_in_9_modules_ending_with_quizzes(self):
         problems = page_structure_problems(self.pages)
         if problems:
             self.fail(
@@ -44,26 +44,32 @@ class CourseNavigationTests(unittest.TestCase):
                 )
             )
 
-    def test_every_quiz_page_links_to_one_quiz(self):
+    def test_quiz_pages_do_not_link_to_retired_forms(self):
         problems = []
         for page in self.quizzes:
-            quiz_links = [
+            forms_links = [
                 link
                 for link in markdown_links(REPO_ROOT / page.name)
                 if not link.is_image
-                and link.target.startswith("https://")
-                and resolve(link.target, page.name).kind == "external"
+                and "forms.office.com" in link.target.lower()
             ]
-            if len(quiz_links) != 1:
-                problems.append(f"{page.name} has {len(quiz_links)} https quiz links (expected exactly 1)")
+            if forms_links:
+                problems.append(f"{page.name} still links to Microsoft Forms")
         if problems:
             self.fail(
                 format_report(
-                    "Some quiz pages do not link to exactly one quiz:",
+                    "Some quiz pages still link to retired Microsoft Forms quizzes:",
                     problems,
-                    "add a single https:// link to the quiz form on each End of module quiz page.",
+                    "keep the self-check on the course page and remove retired Forms links.",
                 )
             )
+
+    def test_module_9_quiz_is_an_offline_self_check(self):
+        page = REPO_ROOT / "9.4 End of module quiz.md"
+        text = read_text(page)
+        self.assertIn("## Choose the best response", text)
+        self.assertIn("## Answers and feedback", text)
+        self.assertEqual(len(re.findall(r"^### \d+\.", text, re.MULTILINE)), 8)
 
     def test_readme_links_to_every_numbered_page(self):
         missing = missing_page_links(README, self.pages)
