@@ -64,7 +64,7 @@ Check heading order, table columns, links, images and alt text in the rendered p
 ## Continuous integration and pull requests
 
 - `.github/workflows/validate-course.yml` runs the course tests on pull requests, pushes to `main` and manual dispatch. Keep repository permissions read-only (`contents: read`). Validation must not publish, translate content or depend on service secrets.
-- `.github/workflows/jekyll-gh-pages.yml` publishes the Docsify site to GitHub Pages on pushes to `main` and manual dispatch. On pull requests it only builds the site, so Jekyll errors (for example, a stray `{{` or `{%` in Markdown) fail before merge. Only its deploy job has Pages write and OIDC permissions. It isn't needed for local preview.
+- `.github/workflows/jekyll-gh-pages.yml` publishes the Docsify site to GitHub Pages on pushes to `main` and manual dispatch. On pull requests it only builds the site, so Jekyll errors (for example, Liquid template braces in Markdown) fail before merge. Only its deploy job has Pages write and OIDC permissions. It isn't needed for local preview.
 - No workflow here translates content. Don't add one, and don't edit generated translation output by hand.
 
 Use a feature branch and a pull request rather than pushing to `main`. Use a descriptive title such as `Update: Module 8 - Explain document access` or `Docs: Clarify study guide checkpoints`. Summarize the learner-facing change and checks run. Review the diff for unintended generated files and request at least one maintainer review for accuracy, accessibility and vendor neutrality.
