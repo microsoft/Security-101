@@ -6,82 +6,50 @@
 [![GitHub forks](https://img.shields.io/github/forks/microsoft/Security-101)](https://github.com/microsoft/Security-101/forks)
 
 
-### 🌐 Multi-Language Support
+# Cybersecurity for Beginners
 
-#### Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator)
+How can a community library share opening hours without exposing private records? What should its AI assistant do when it can't verify an answer? Learn to make security decisions like these across **eight modules, 24 lessons and eight module quizzes**.
+
+**[Start with the study guide](./study_guide.md)** to choose a pace, try a checkpoint after each module and compare your reasoning with worked answers. You can complete the course and the library project on paper. No account, coding experience or paid tools are required.
+
+Each lesson takes about 30-60 minutes. [Go straight to the modules](#modules-overview) if you're ready to read.
+
+## Languages
+
+Translations are maintained with [Co-op Translator](https://github.com/Azure/co-op-translator).
 
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE START -->
 [Arabic](./translations/ar/README.md) | [Bengali](./translations/bn/README.md) | [Bulgarian](./translations/bg/README.md) | [Burmese (Myanmar)](./translations/my/README.md) | [Chinese (Simplified)](./translations/zh/README.md) | [Chinese (Traditional, Hong Kong)](./translations/hk/README.md) | [Chinese (Traditional, Macau)](./translations/mo/README.md) | [Chinese (Traditional, Taiwan)](./translations/tw/README.md) | [Croatian](./translations/hr/README.md) | [Czech](./translations/cs/README.md) | [Danish](./translations/da/README.md) | [Dutch](./translations/nl/README.md) | [Estonian](./translations/et/README.md) | [Finnish](./translations/fi/README.md) | [French](./translations/fr/README.md) | [German](./translations/de/README.md) | [Greek](./translations/el/README.md) | [Hebrew](./translations/he/README.md) | [Hindi](./translations/hi/README.md) | [Hungarian](./translations/hu/README.md) | [Indonesian](./translations/id/README.md) | [Italian](./translations/it/README.md) | [Japanese](./translations/ja/README.md) | [Korean](./translations/ko/README.md) | [Lithuanian](./translations/lt/README.md) | [Malay](./translations/ms/README.md) | [Marathi](./translations/mr/README.md) | [Nepali](./translations/ne/README.md) | [Norwegian](./translations/no/README.md) | [Persian (Farsi)](./translations/fa/README.md) | [Polish](./translations/pl/README.md) | [Portuguese (Brazil)](./translations/br/README.md) | [Portuguese (Portugal)](./translations/pt/README.md) | [Punjabi (Gurmukhi)](./translations/pa/README.md) | [Romanian](./translations/ro/README.md) | [Russian](./translations/ru/README.md) | [Serbian (Cyrillic)](./translations/sr/README.md) | [Slovak](./translations/sk/README.md) | [Slovenian](./translations/sl/README.md) | [Spanish](./translations/es/README.md) | [Swahili](./translations/sw/README.md) | [Swedish](./translations/sv/README.md) | [Tagalog (Filipino)](./translations/tl/README.md) | [Tamil](./translations/ta/README.md) | [Thai](./translations/th/README.md) | [Turkish](./translations/tr/README.md) | [Ukrainian](./translations/uk/README.md) | [Urdu](./translations/ur/README.md) | [Vietnamese](./translations/vi/README.md)
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE END -->
 
-**If you wish to have additional translations languages supported are listed [here](https://github.com/Azure/co-op-translator/blob/main/docs/supported-languages.md)**
-
-#### Join Our Community 
-[![Microsoft Foundry Discord](https://dcbadge.limes.pink/api/server/nTYy5BXMWG)](https://discord.gg/nTYy5BXMWG)
-
-# 🚀 Cybersecurity for Beginners – a curriculum
-
-In this rapidly changing age of AI technology adoption, it is even more critical to understand how to secure IT systems. This course is designed to teach you fundamental cyber security concepts to kick-start your security learning. It is vendor agnostic and is divided into small lessons that should take around 30-60 mins to complete. Each lesson has a small quiz and links to further reading if you want to dive into the topic a bit more.
+See the [languages supported by Co-op Translator](https://github.com/Azure/co-op-translator/blob/main/docs/supported-languages.md) for additional options.
 
 ![Cybersecurity for Beginners](images/banner.jpg)
 
-What this course covers 📚
+## Modules overview
 
-- 🔐 Basic cyber security concepts such as the CIA triad, the differences between risks, threats, etc,
-- 🛡️ Understanding what a security control is and what forms they take.
-- 🌐 Understanding what zero trust is and why this is important in modern cyber security.
-- 🔑 Understanding key concepts and themes across identity, networking, security operations, infrastructure and data security.
-- 🔧 Giving some examples of tools used to implement security controls.
+Start with what you want to protect, then decide who needs access, how to keep services running and what to do when something goes wrong. The course focuses on defensive decisions that apply across products, not tool setup, offensive techniques or specific compliance standards.
 
-What this course does not cover 🙅‍♂️
+Read the lessons in order, then try the quiz at the end of each module. The [study guide](./study_guide.md) includes an alternative to each online quiz, a glossary and a final project.
 
-- 🚫 How to use specific security tools.
-- 🚫 How to "hack" or do red teaming/offensive security.
-- 🚫 Learning about specific compliance standards.
+| Module | Lessons | What you'll be able to do | Quiz |
+| --- | --- | --- | --- |
+| 1. Basic security concepts | [1.1 The CIA triad](https://github.com/microsoft/Security-101/blob/main/1.1%20The%20CIA%20triad%20and%20other%20key%20concepts.md), [1.2 Common threats](https://github.com/microsoft/Security-101/blob/main/1.2%20Common%20cybersecurity%20threats.md), [1.3 Risk management](https://github.com/microsoft/Security-101/blob/main/1.3%20Understanding%20risk%20management.md), [1.4 Practices and documentation](https://github.com/microsoft/Security-101/blob/main/1.4%20Security%20practices%20and%20documentation.md), [1.5 Zero Trust](https://github.com/microsoft/Security-101/blob/main/1.5%20Zero%20trust.md), [1.6 Shared responsibility](https://github.com/microsoft/Security-101/blob/main/1.6%20Shared%20responsibility%20model.md) | Identify risks to confidentiality, integrity and availability. Choose safeguards and explain who manages them. | [1.7 Quiz](https://github.com/microsoft/Security-101/blob/main/1.7%20End%20of%20module%20quiz.md) |
+| 2. Identity and access management | [2.1 Identity concepts](https://github.com/microsoft/Security-101/blob/main/2.1%20IAM%20key%20concepts.md), [2.2 Identity and Zero Trust](https://github.com/microsoft/Security-101/blob/main/2.2%20IAM%20zero%20trust%20architecture.md), [2.3 Identity controls](https://github.com/microsoft/Security-101/blob/main/2.3%20IAM%20capabilities.md) | Distinguish verifying identity from granting access. Limit permissions to what a task requires. | [2.4 Quiz](https://github.com/microsoft/Security-101/blob/main/2.4%20End%20of%20module%20quiz.md) |
+| 3. Network security | [3.1 Networking concepts](https://github.com/microsoft/Security-101/blob/main/3.1%20Networking%20key%20concepts.md), [3.2 Networks and Zero Trust](https://github.com/microsoft/Security-101/blob/main/3.2%20Networking%20zero%20trust%20architecture.md), [3.3 Network controls](https://github.com/microsoft/Security-101/blob/main/3.3%20Network%20security%20capabilities.md) | Explain how encryption protects traffic and how separating networks limits access. | [3.4 Quiz](https://github.com/microsoft/Security-101/blob/main/3.4%20End%20of%20module%20quiz.md) |
+| 4. Security operations | [4.1 Security operations concepts](https://github.com/microsoft/Security-101/blob/main/4.1%20SecOps%20key%20concepts.md), [4.2 Monitoring and Zero Trust](https://github.com/microsoft/Security-101/blob/main/4.2%20SecOps%20zero%20trust%20architecture.md), [4.3 Detection and response tools](https://github.com/microsoft/Security-101/blob/main/4.3%20SecOps%20capabilities.md) | Use event records to investigate an alert and decide how to respond. | [4.4 Quiz](https://github.com/microsoft/Security-101/blob/main/4.4%20End%20of%20module%20quiz.md) |
+| 5. Application security | [5.1 Secure design](https://github.com/microsoft/Security-101/blob/main/5.1%20AppSec%20key%20concepts.md), [5.2 Application security tools](https://github.com/microsoft/Security-101/blob/main/5.2%20AppSec%20key%20capabilities.md) | Explain where applications should check inputs and permissions and how teams can spot mistakes before release. | [5.3 Quiz](https://github.com/microsoft/Security-101/blob/main/5.3%20End%20of%20module%20quiz.md) |
+| 6. Infrastructure security | [6.1 Infrastructure concepts](https://github.com/microsoft/Security-101/blob/main/6.1%20Infrastructure%20security%20key%20concepts.md), [6.2 Infrastructure controls](https://github.com/microsoft/Security-101/blob/main/6.2%20Infrastructure%20security%20capabilities.md) | Plan software updates and reduce exposure from unnecessary services or unsafe settings. | [6.3 Quiz](https://github.com/microsoft/Security-101/blob/main/6.3%20End%20of%20module%20quiz.md) |
+| 7. Data security | [7.1 Data security concepts](https://github.com/microsoft/Security-101/blob/main/7.1%20Data%20security%20key%20concepts.md), [7.2 Data protection controls](https://github.com/microsoft/Security-101/blob/main/7.2%20Data%20security%20capabilities.md) | Classify information, decide how long to keep it and prevent unintended sharing. | [7.3 Quiz](https://github.com/microsoft/Security-101/blob/main/7.3%20End%20of%20module%20quiz.md) |
+| 8. AI security | [8.1 AI security concepts](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md), [8.2 AI safeguards](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md), [8.3 Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md) | Check answers against evidence, recognize misleading instructions and respond to harm. Explain where to check document access and when to stop an agent's proposed action. | [8.4 Quiz](https://github.com/microsoft/Security-101/blob/main/8.4%20End%20of%20module%20quiz.md) |
 
-[![Watch the video](images/intro_placeholder.png)](https://learn-video.azurefd.net/vod/player?id=a0fe1cef-c064-4d59-97a9-e89e12a99b4d)
+## Practice and further learning
 
-When you have finished this course, you can move onto some of our Microsoft Learn modules. We recommend you continue your learning with  [Microsoft Security, Compliance, and Identity Fundamentals.](https://learn.microsoft.com/training/paths/describe-concepts-of-security-compliance-identity/?WT.mc_id=academic-96948-sayoung) 
+Try the [community library AI assistant project](./study_guide.md#capstone-a-community-library-ai-assistant). Decide what a visitor may read and what the assistant may do. The optional offline example uses Python 3.11 or later with no extra packages. From the repository root, run `python samples/library_access.py`.
 
-Ultimately, you could consider taking the [Exam SC-900: Microsoft Security, Compliance, and Identity Fundamentals exam.](https://learn.microsoft.com/credentials/certifications/exams/sc-900/?WT.mc_id=academic-96948-sayoung)
+For more practice, explore [Introduction to security, compliance, and identity concepts](https://learn.microsoft.com/training/paths/describe-concepts-of-security-compliance-identity/) on Microsoft Learn. If you're considering certification, review the [SC-900 certification requirements](https://learn.microsoft.com/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-> 💁 If you have any feedback or suggestions on this course and any content we're missing, we'd love to hear from you!
-
-## Modules Overview 📝 
-| **Module number** | **Module name**                           | **Concepts taught**                  | **Learning objectives**                                                                                          |
-|-------------------|-------------------------------------------|--------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| **1.1**           | Basic security concepts                   | [The CIA triad](https://github.com/microsoft/Security-101/blob/main/1.1%20The%20CIA%20triad%20and%20other%20key%20concepts.md)                        | Learn about confidentiality, availability and integrity. Also authenticity and also nonrepudiation and privacy. |
-| **1.2**           | Basic security concepts                   | [Common cyber security threats](https://github.com/microsoft/Security-101/blob/main/1.2%20Common%20cybersecurity%20threats.md)        | Learn about the common cyber security threats facing individuals and organizations.                             |
-| **1.3**           | Basic security concepts                   | [Understanding risk management](https://github.com/microsoft/Security-101/blob/main/1.3%20Understanding%20risk%20management.md)       | Learn about assessing and understanding risk – impact/likelihood and implementing controls.                                                                                                               | |
-| **1.4**           | Basic security concepts                   | [Security practices and documentation](https://github.com/microsoft/Security-101/blob/main/1.4%20Security%20practices%20and%20documentation.md) | Learn about the difference between policies, procedures, standards and regulations/laws.                         |
-| **1.5**           | Basic security concepts                   | [Zero trust](https://github.com/microsoft/Security-101/blob/main/1.5%20Zero%20trust.md)                           | Learn about what is zero trust and how does it affect architecture? What is defense in depth?                   |
-| **1.6**           | Basic security concepts                   | [The shared responsibility model](https://github.com/microsoft/Security-101/blob/main/1.6%20Shared%20responsibility%20model.md)                           | What is the shared responsibility model and how does it affect cyber security?                  |
-| **1.7**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/1.7%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **2.1**           | Identity & access management fundamentals | [IAM key concepts](https://github.com/microsoft/Security-101/blob/main/2.1%20IAM%20key%20concepts.md)                     | Learn about the principle of least privilege, segregation of duties, how IAM supports zero trust.               |
-| **2.2**           | Identity & access management fundamentals | [IAM zero trust architecture](https://github.com/microsoft/Security-101/blob/main/2.2%20IAM%20zero%20trust%20architecture.md)          | Learn about how identity is the new perimeter for modern IT environments and the threats it mitigates.          |
-| **2.3**           | Identity & access management fundamentals | [IAM capabilities](https://github.com/microsoft/Security-101/blob/main/2.3%20IAM%20capabilities.md)                     | Learn about IAM capabilities and controls to secure identities                                                  |
-| **2.4**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/2.4%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **3.1**           | Network security fundamentals             | [Networking key concepts](https://github.com/microsoft/Security-101/blob/main/3.1%20Networking%20key%20concepts.md)              | Learn about networking concepts (IP addressing, port numbers, encryption, etc.)                                 |
-| **3.2**           | Network security fundamentals             | [Networking zero trust architecture](https://github.com/microsoft/Security-101/blob/main/3.2%20Networking%20zero%20trust%20architecture.md)   | Learn about how networking contributes to an E2E ZT architecture and the threats it mitigates.                  |
-| **3.3**           | Network security fundamentals             | [Network security capabilities](https://github.com/microsoft/Security-101/blob/main/3.3%20Network%20security%20capabilities.md)        | Learn about network security tooling – firewalls, WAF, DDoS protection, etc.                                    |
-| **3.4**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/3.4%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **4.1**           | Security operations fundamentals          | [SecOps key concepts](https://github.com/microsoft/Security-101/blob/main/4.1%20SecOps%20key%20concepts.md)                  | Learn about why security operations are important and how it differs from normal IT ops teams.                  |
-| **4.2**           | Security operations fundamentals          | [SecOps zero trust architecture](https://github.com/microsoft/Security-101/blob/main/4.2%20SecOps%20zero%20trust%20architecture.md)       | Learn about how SecOps contributes to an E2E ZT architecture and the threats it mitigates.                      |
-| **4.3**           | Security operations fundamentals          | [SecOps capabilities](https://github.com/microsoft/Security-101/blob/main/4.3%20SecOps%20capabilities.md)                  | Learn about SecOps tooling – SIEM, XDR, etc.                                                                    |
-| **4.4**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/4.4%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **5.1**           | Application security fundamentals         | [AppSec key concepts](https://github.com/microsoft/Security-101/blob/main/5.1%20AppSec%20key%20concepts.md)                  | Learn about AppSec concepts such as secure by design, input validation, etc.                                    |
-| **5.2**           | Application security fundamentals         | [AppSec capabilities](https://github.com/microsoft/Security-101/blob/main/5.2%20AppSec%20key%20capabilities.md)                  | Learn about AppSec tooling: pipeline security tools, code scanning, secret scanning, etc.                       |
-| **5.3**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/5.3%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **6.1**           | Infrastructure security fundamentals      | [Infrastructure security key concepts](https://github.com/microsoft/Security-101/blob/main/6.1%20Infrastructure%20security%20key%20concepts.md) | Learn about hardening systems, patching, security hygiene, container security.                                  |
-| **6.2**           | Infrastructure security fundamentals      | [Infrastructure security capabilities](https://github.com/microsoft/Security-101/blob/main/6.2%20Infrastructure%20security%20capabilities.md) | Learn about tooling that can assist with infrastructure security e.g. CSPM, container security, etc.            |
-| **6.3**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/6.3%20End%20of%20module%20quiz.md)                        |                                      |                                                                                                                 |
-| **7.1**           | Data security fundamentals                | [Data security key concepts](https://github.com/microsoft/Security-101/blob/main/7.1%20Data%20security%20key%20concepts.md)           | Learn about data classification and retention and why this is important to an organization.                     |
-| **7.2**           | Data security fundamentals                | [Data security capabilities](https://github.com/microsoft/Security-101/blob/main/7.2%20Data%20security%20capabilities.md)           | Learn about data security tooling – DLP, inside risk management, data governance, etc.                          |
-| **7.3**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/7.3%20End%20of%20module%20quiz.md)                        |
-| **8.1**           | AI security fundamentals                | [AI security key concepts](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md)          | Learn about the differences and similarities between traditional security and AI security.                 |
-| **8.2**           | AI security fundamentals                | [AI security capabilities](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md)           | Learn about AI security tooling and the controls that can be used to secure AI.                         |
-| **8.3**           | AI security fundamentals                | [Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md)          | Learn about what responsible AI is and AI specific harms that security professionals need to be aware of.                          |
-| **8.4**           | [End of module quiz](https://github.com/microsoft/Security-101/blob/main/8.4%20End%20of%20module%20quiz.md)     
+[![Watch the Cybersecurity for Beginners introduction](images/intro_placeholder.png)](https://learn-video.azurefd.net/vod/player?id=a0fe1cef-c064-4d59-97a9-e89e12a99b4d)
 
 ## 🎒 Other Courses 
 
@@ -121,13 +89,9 @@ Our team produces other courses! Check out:
 [![Copilot Adventure](https://img.shields.io/badge/Copilot%20Adventure-FDE68A?style=for-the-badge&labelColor=E5E7EB&color=FDE68A)](https://github.com/microsoft/CopilotAdventures?WT.mc_id=academic-105485-koreyst)
 <!-- CO-OP TRANSLATOR OTHER COURSES END -->
 
-## Getting Help
+## Getting help
 
-If you get stuck or have any questions about building AI apps. Join fellow learners and experienced developers in discussions about MCP. It's a supportive community where questions are welcome and knowledge is shared freely.
+For a confusing explanation, a broken link or a suggestion, search the [course issues](https://github.com/microsoft/Security-101/issues) first. If you open a new issue, include the lesson number and describe the part you found unclear. Leave out personal information and credentials.
 
-[![Microsoft Foundry Discord](https://dcbadge.limes.pink/api/server/nTYy5BXMWG)](https://discord.gg/nTYy5BXMWG)
-
-If you have product feedback or errors while building visit:
-
-[![Microsoft Foundry Developer Forum](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
+To report a security vulnerability, follow the [private reporting instructions](https://github.com/microsoft/Security-101/blob/main/SECURITY.md) instead of opening a public issue.
 
