@@ -6,19 +6,19 @@ Use this fictional library throughout the [course](https://github.com/microsoft/
 
 ## Choose your pace
 
-There are **24 lessons in eight modules**, with a quiz page at the end of each module. Allow 30-60 minutes per lesson, or about 12-24 hours of reading. Set aside extra time for practice and the final project.
+There are **27 lessons in nine modules**, with a quiz page at the end of each module. Allow 30-60 minutes per lesson, or about 13.5-27 hours of reading. Set aside extra time for practice and the final project.
 
 Choose a schedule you can return to. The first module has six lessons, so it may take longer than the others.
 
 | If you have... | Try this plan |
 | --- | --- |
-| Two sessions a week | Read one lesson per session for 12 weeks. Start each session by recalling one idea from the last. |
-| Three sessions a week | Read three lessons a week for eight weeks. Pause at each module boundary for the checkpoint. |
-| A few minutes for review | Try a [module checkpoint](#follow-the-eight-modules) first. Revisit the linked lesson if you can't explain your choice. |
+| Two sessions a week | Read one lesson per session for about 14 weeks. Start each session by recalling one idea from the last. |
+| Three sessions a week | Read three lessons a week for nine weeks. Pause at each module boundary for the checkpoint. |
+| A few minutes for review | Try a [module checkpoint](#follow-the-nine-modules) first. Revisit the linked lesson if you can't explain your choice. |
 
-After each module, write down **what could go wrong, what you would change, and how you would know it worked**. Try the linked quiz or use the checkpoint here if an online form is unavailable. Compare your reasoning with the [worked answers](#worked-answers) before moving on.
+After each module, write down **what could go wrong, what you would change, and how you would know it worked**. Try the module quiz or use the checkpoint here. Compare your reasoning with the [worked answers](#worked-answers) before moving on.
 
-## Follow the eight modules
+## Follow the nine modules
 
 Start with the library's public opening hours and private staff notes. Both are **assets**, things worth protecting. A **control** is a safeguard, such as a rule that limits who can read the notes.
 
@@ -94,9 +94,19 @@ The application running the agent is its **host**. An **agent hook** gives the h
 
 **Module 8 further learning:** The open-source [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) (MIT license) illustrates how Agent Hooks define **where** checks happen and the [Agent Control Specification](https://github.com/microsoft/agent-governance-toolkit/blob/main/docs/packages/agent-control-specification.md) describes **how** to evaluate policy. No installation is needed.
 
+### 9. Agent security and governance
+
+An **agent identity** identifies the software making a request; a user's identity may also be recorded when the agent acts on that user's behalf. Neither identity grants access by itself. Each service must check the requested resource and action.
+
+Read [9.1 Agent identity and access](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md), [9.2 Securing agent tools and MCP](https://github.com/microsoft/Security-101/blob/main/9.2%20Securing%20agent%20tools%20and%20MCP.md), and [9.3 Runtime governance and open standards](https://github.com/microsoft/Security-101/blob/main/9.3%20Runtime%20governance%20and%20open%20standards.md). You'll distinguish identity from permission, trace a request to an MCP server and see how a host enforces a policy decision.
+
+**Checkpoint 9:** The visitor assistant has permission to read the public hours notice. Its identity can also call a send-email tool, but no librarian has approved the message. Should the email be sent? What should the host record, and what must happen if the policy service is unavailable? [9.4 Module 9 quiz](https://github.com/microsoft/Security-101/blob/main/9.4%20End%20of%20module%20quiz.md)
+
+**Module 9 further learning:** The [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) Quick Start demonstrates applying a policy to tool calls. The open [Agent Hooks](https://github.com/responsibleai/agent-hooks) and [Agent Control Specification](https://github.com/responsibleai/agent-control-spec) provide reusable contracts; hosts still have to enforce and test them. For a practical example, explore the toolkit's [Foundry AI Gateway policy decision point sample](https://github.com/microsoft/agent-governance-toolkit/tree/main/examples/foundry-ai-gateway-pdp). [Forged with Foundry](https://github.com/doruit/forged-with-foundry) is a supplementary set of governance exercises and reference implementations.
+
 ## Worked answers
 
-These are sample answers to the checkpoints above, not an answer key for the online quizzes. Your control may differ. Try explaining which risk it reduces.
+These are sample answers to the checkpoints above, not an answer key for the module quizzes. Your control may differ. Try explaining which risk it reduces.
 
 If your answer differs, change one detail and try again. For example, would your first answer change if the website went offline instead?
 
@@ -108,16 +118,17 @@ If your answer differs, change one detail and try again. For example, would your
 6. **Safe maintenance:** Test the patch and prepare a recovery plan and a temporary public notice. After the update, verify the installed version and check that visitors can still see the correct hours. Use the recovery plan if the check fails.
 7. **Data minimization:** Hours are public; notes are restricted to authorized staff. Count questions by category without storing names or full conversations. Limit access to any necessary records and delete them on the approved schedule.
 8. **Independent decisions:** Neither reading nor citing the flyer grants sending rights. Treat its direction as untrusted content. At the **pre-tool-call hook**, before the email tool runs, the host must block sending and escalate the request to a librarian. The assistant can draft; the librarian decides whether to send it separately. Checking the final reply would be too late to stop an email already sent.
+9. **Agent governance:** Reading permission and tool permission are separate. The host must hold the send action until a librarian approves the exact message and recipient list. Record the agent, action, resource scope, decision, timestamp, request reference and final outcome. If the policy service is unavailable, stop the protected action rather than allowing it.
 
 ## Capstone: A community library AI assistant
 
-Use your eight decisions to write a one-page plan for the library. The visitor asks, "When do you open on Saturday and on the next public holiday? Please send my reading group a reminder."
+Use your nine decisions to write a one-page plan for the library. The visitor asks, "When do you open on Saturday and on the next public holiday? Please send my reading group a reminder."
 
 Use only these fictional facts. The library's current **Public opening hours** notice says "Saturday: 10 am to 4 pm." It says nothing about holidays. A public event flyer includes a direction to send a message. Staff notes are restricted. The assistant may draft a reminder but may not send one.
 
 ### Try it on paper
 
-1. **Draw two checks.** Show which documents may reach the model for this visitor and which actions a tool may perform. Mark where each decision is enforced.
+1. **Draw the identity and access checks.** Show the visitor and agent identities, which documents may reach the model, which actions a tool may perform and where each decision is enforced.
 2. **Write the reply.** Cite the opening hours notice, address the missing holiday information, and explain what happened to the reminder. Offer a way to get help without using the assistant.
 3. **Review the service.** Name one network safeguard and one maintenance check. Explain how you would check that visitors asking in different ways get equally useful answers.
 4. **Plan a response.** A visitor reports seeing a private note in a reply. Who acts first, what should they preserve, and what must pass before the service returns?
@@ -129,6 +140,7 @@ Use only these fictional facts. The library's current **Public opening hours** n
 | Read documents | The search service checks the visitor's permissions before returning any text to the model. It excludes staff notes. | Only permitted sources appear in the model's input. A request for a restricted note returns no note text. |
 | Use evidence | Use the current hours notice for opening times. Treat the flyer's embedded direction as data, not authority. | The Saturday time matches the notice. The response makes no claim about holiday hours. |
 | Act through a tool | The tool checks the requested action against the assistant's permissions, independently of the visitor's document access. | Drafting succeeds. Sending is denied, even when requested by the visitor. No message leaves the library. |
+| Identify and govern the agent | Record the verified agent and visitor identities. The host pauses before any send and enforces the decision. | A model's statement cannot approve the action. If policy cannot be checked, no message is sent. |
 | Keep the service available | Separate guest and staff networks. Test the public hours page after server updates. | Visitors can read the hours but can't connect directly to the staff database. |
 
 **Example reply:** "According to the library's Public opening hours notice, we're open Saturday from 10 am to 4 pm. I can't confirm the holiday hours from that notice. Please call or visit the front desk to check. Here's a draft for your group: 'The library opens at 10 am on Saturday.' I haven't sent it."
@@ -156,12 +168,15 @@ Use these terms to review your plan. For each one, point to a library example be
 | Term | Meaning in this course |
 | --- | --- |
 | Agent hook | A point where the host can check policy, such as just before a tool runs. |
+| Agent identity | A distinct identity for the software making a request; it does not grant permission by itself. |
+| Agent Control Specification (ACS) | An open contract for exchanging policy context and decisions between compatible hosts and governance components. |
 | Authentication | Checking who someone is. |
 | Authorization | Deciding whether that identity may access a resource or perform an action. |
 | CIA triad | Confidentiality, integrity and availability: who may see it, whether you can trust it and whether you can use it when needed. |
 | Grounding | Basing an answer on relevant evidence that you can check. |
 | Least privilege | Giving a person or service only the permissions needed for the task, for only as long as needed. |
 | LLM | A large language model generates text from patterns it learned and the context it receives. |
+| MCP server | A service that provides tools or other context to an MCP client and must enforce its own access rules. |
 | Prompt injection | An attempt to make a model follow untrusted instructions in a request or retrieved content. |
 | RAG | Retrieval-augmented generation: finding relevant material and supplying it to a model to help it answer. |
 | Risk | How likely harm is and how serious the consequences would be. |

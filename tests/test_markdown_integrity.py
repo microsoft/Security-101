@@ -1,7 +1,7 @@
 """Check links, images and Markdown structure in the English course files.
 
 Files checked: every Markdown file in the repository root (including
-README.md, the 32 numbered pages and study_guide.md) and in samples/.
+README.md, the 36 numbered pages and study_guide.md) and in samples/.
 Translations are generated automatically and are deliberately not checked.
 """
 

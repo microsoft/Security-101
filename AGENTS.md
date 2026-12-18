@@ -7,7 +7,7 @@ Security-101 is Microsoft's beginner-friendly, vendor-neutral cybersecurity curr
 Work on the English source files only. Do not edit, regenerate or reformat `translations/`, `translated_images/` or any other generated translations. Preserve the generated language table and other courses blocks in `README.md`, including their `CO-OP TRANSLATOR` markers. Translations are produced by a separate localization flow, not by a workflow in this repository.
 
 - `README.md` is the course entry point. `study_guide.md` contains the learning path, checkpoints, worked answers, glossary and community library AI assistant capstone.
-- The root contains 24 numbered lessons and eight numbered quiz pages. Keep filenames, links and learning outcomes in both navigation files aligned with the course.
+- The root contains 27 numbered lessons and nine numbered quiz pages. Keep filenames, links and learning outcomes in both navigation files aligned with the course.
 - `images/` holds original assets. `index.html` loads Docsify to render Markdown in the browser. No local site build is required.
 - `samples/library_access.py` is an optional offline illustration of access decisions. `tests/` contains the automated checks. Keep both usable with Python 3.11+ and the standard library alone.
 - `.github/workflows/` contains the course validation and GitHub Pages workflows. `.github/ISSUE_TEMPLATE/` holds the course issue templates.
@@ -25,6 +25,7 @@ Work on the English source files only. Do not edit, regenerate or reformat `tran
 | 6. Infrastructure security | 6.1-6.2 | 6.3 |
 | 7. Data security | 7.1-7.2 | 7.3 |
 | 8. AI security | 8.1-8.3 | 8.4 |
+| 9. Agent security and governance | 9.1-9.3 | 9.4 |
 
 Keep root lesson filenames in the form `[module].[lesson] [Title].md`, including spaces and exact capitalization, for example `1.1 The CIA triad and other key concepts.md`. End each module with `[module].[last number] End of module quiz.md`. When changing the sequence, update this table, links between lessons, both navigation files and any checks that depend on the sequence.
 

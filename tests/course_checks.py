@@ -27,8 +27,8 @@ REPO_OWNER_AND_NAME = ("microsoft", "security-101")
 DEFAULT_BRANCH = "main"
 REPO_URL = "https://github.com/microsoft/Security-101"
 
-EXPECTED_PAGE_COUNT = 32
-EXPECTED_MODULE_COUNT = 8
+EXPECTED_PAGE_COUNT = 36
+EXPECTED_MODULE_COUNT = 9
 QUIZ_TITLE = "End of module quiz"
 STUDY_GUIDE = "study_guide.md"
 GENERATED_FOLDERS = ("translations", "translated_images")

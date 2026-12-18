@@ -8,11 +8,11 @@
 
 # Cybersecurity for Beginners
 
-How can a community library share opening hours without exposing private records? What should its AI assistant do when it can't verify an answer? Learn to make security decisions like these across **eight modules, 24 lessons and eight module quizzes**.
+How can a community library share opening hours without exposing private records? What should its AI assistant do when it can't verify an answer? Learn to make security decisions like these across **nine modules, 27 lessons and nine module quizzes**.
 
 **[Start with the study guide](./study_guide.md)** to choose a pace, try a checkpoint after each module and compare your reasoning with worked answers. You can complete the course and the library project on paper. No account, coding experience or paid tools are required.
 
-Each lesson takes about 30-60 minutes. [Go straight to the modules](#modules-overview) if you're ready to read.
+Each lesson takes about 30-60 minutes. [Go straight to the modules](#modules-overview) or check the [course changelog](./changelog.md) to see what's new since your last visit.
 
 ## Languages
 
@@ -30,7 +30,7 @@ See the [languages supported by Co-op Translator](https://github.com/Azure/co-op
 
 Start with what you want to protect, then decide who needs access, how to keep services running and what to do when something goes wrong. The course focuses on defensive decisions that apply across products, not tool setup, offensive techniques or specific compliance standards.
 
-Read the lessons in order, then try the quiz at the end of each module. The [study guide](./study_guide.md) includes an alternative to each online quiz, a glossary and a final project.
+Read the lessons in order, then try the quiz at the end of each module. The [study guide](./study_guide.md) includes a checkpoint for each module, worked answers, a glossary and a final project.
 
 | Module | Lessons | What you'll be able to do | Quiz |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Read the lessons in order, then try the quiz at the end of each module. The [stu
 | 6. Infrastructure security | [6.1 Infrastructure concepts](https://github.com/microsoft/Security-101/blob/main/6.1%20Infrastructure%20security%20key%20concepts.md), [6.2 Infrastructure controls](https://github.com/microsoft/Security-101/blob/main/6.2%20Infrastructure%20security%20capabilities.md) | Plan software updates and reduce exposure from unnecessary services or unsafe settings. | [6.3 Quiz](https://github.com/microsoft/Security-101/blob/main/6.3%20End%20of%20module%20quiz.md) |
 | 7. Data security | [7.1 Data security concepts](https://github.com/microsoft/Security-101/blob/main/7.1%20Data%20security%20key%20concepts.md), [7.2 Data protection controls](https://github.com/microsoft/Security-101/blob/main/7.2%20Data%20security%20capabilities.md) | Classify information, decide how long to keep it and prevent unintended sharing. | [7.3 Quiz](https://github.com/microsoft/Security-101/blob/main/7.3%20End%20of%20module%20quiz.md) |
 | 8. AI security | [8.1 AI security concepts](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md), [8.2 AI safeguards](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md), [8.3 Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md) | Check answers against evidence, recognize misleading instructions and respond to harm. Explain where to check document access and when to stop an agent's proposed action. | [8.4 Quiz](https://github.com/microsoft/Security-101/blob/main/8.4%20End%20of%20module%20quiz.md) |
+| 9. Agent security and governance | [9.1 Agent identity and access](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md), [9.2 Securing agent tools and MCP](https://github.com/microsoft/Security-101/blob/main/9.2%20Securing%20agent%20tools%20and%20MCP.md), [9.3 Runtime governance and open standards](https://github.com/microsoft/Security-101/blob/main/9.3%20Runtime%20governance%20and%20open%20standards.md) | Assign agents accountable identities, protect tool and MCP access, and explain how runtime policies and open standards help govern actions. | [9.4 Quiz](https://github.com/microsoft/Security-101/blob/main/9.4%20End%20of%20module%20quiz.md) |
 
 ## Practice and further learning
 

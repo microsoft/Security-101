@@ -1,10 +1,11 @@
 """Check that learners can navigate the English course from start to finish.
 
-The course has 32 numbered pages across 8 modules, and each module ends with
+The course has 36 numbered pages across 9 modules, and each module ends with
 an "End of module quiz" page. README.md and study_guide.md must link to every
 numbered page so nobody gets lost.
 """
 
+import re
 import unittest
 
 from course_checks import (
@@ -32,7 +33,7 @@ class CourseNavigationTests(unittest.TestCase):
         cls.pages = numbered_pages()
         cls.quizzes = [page for page in cls.pages if page.is_quiz]
 
-    def test_course_has_32_numbered_pages_in_8_modules_ending_with_quizzes(self):
+    def test_course_has_36_numbered_pages_in_9_modules_ending_with_quizzes(self):
         problems = page_structure_problems(self.pages)
         if problems:
             self.fail(
@@ -44,26 +45,27 @@ class CourseNavigationTests(unittest.TestCase):
                 )
             )
 
-    def test_every_quiz_page_links_to_one_quiz(self):
-        problems = []
+    def test_quizzes_keep_external_links_in_optional_further_reading(self):
         for page in self.quizzes:
-            quiz_links = [
-                link
-                for link in markdown_links(REPO_ROOT / page.name)
-                if not link.is_image
-                and link.target.startswith("https://")
-                and resolve(link.target, page.name).kind == "external"
-            ]
-            if len(quiz_links) != 1:
-                problems.append(f"{page.name} has {len(quiz_links)} https quiz links (expected exactly 1)")
-        if problems:
-            self.fail(
-                format_report(
-                    "Some quiz pages do not link to exactly one quiz:",
-                    problems,
-                    "add a single https:// link to the quiz form on each End of module quiz page.",
-                )
-            )
+            path = REPO_ROOT / page.name
+            lines = read_text(path).splitlines()
+            for link in markdown_links(path):
+                if resolve(link.target, link.source).kind == "external":
+                    with self.subTest(page=page.name, line=link.line):
+                        self.assertTrue(
+                            lines[link.line - 1].startswith("**Further reading:**"),
+                            "Keep the quiz on this page. Put optional external resources on the "
+                            "'**Further reading:**' line.",
+                        )
+
+    def test_every_quiz_has_questions_and_worked_answers_on_the_page(self):
+        for page in self.quizzes:
+            with self.subTest(page=page.name):
+                text = read_text(REPO_ROOT / page.name)
+                questions = re.findall(r"^### (?:Question )?\d+\b", text, re.MULTILINE)
+                answers = re.findall(r"^(?:\d+\. )?\*\*[A-D]\.", text, re.MULTILINE)
+                self.assertEqual(len(questions), 8 if page.module == 9 else 10)
+                self.assertEqual(len(answers), len(questions), "Include feedback for every question.")
 
     def test_readme_links_to_every_numbered_page(self):
         missing = missing_page_links(README, self.pages)
