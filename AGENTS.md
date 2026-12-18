@@ -4,13 +4,13 @@ Security-101 is Microsoft's beginner-friendly, vendor-neutral cybersecurity curr
 
 ## Scope and source files
 
-Work on the English source files only. Do not edit, regenerate or reformat `translations/`, `translated_images/` or any other generated translations. Preserve the generated language table and other courses blocks in `README.md`, including their `CO-OP TRANSLATOR` markers. Co-op Translator handles translations after pushes to `main`.
+Work on the English source files only. Do not edit, regenerate or reformat `translations/`, `translated_images/` or any other generated translations. Preserve the generated language table and other courses blocks in `README.md`, including their `CO-OP TRANSLATOR` markers. Translations are produced by a separate localization flow, not by a workflow in this repository.
 
 - `README.md` is the course entry point. `study_guide.md` contains the learning path, checkpoints, worked answers, glossary and community library AI assistant capstone.
 - The root contains 24 numbered lessons and eight numbered quiz pages. Keep filenames, links and learning outcomes in both navigation files aligned with the course.
 - `images/` holds original assets. `index.html` loads Docsify to render Markdown in the browser. No local site build is required.
 - `samples/library_access.py` is an optional offline illustration of access decisions. `tests/` contains the automated checks. Keep both usable with Python 3.11+ and the standard library alone.
-- `.github/workflows/` contains validation, translation and GitHub Pages workflows. `.github/ISSUE_TEMPLATE/` holds the course issue templates.
+- `.github/workflows/` contains the course validation and GitHub Pages workflows. `.github/ISSUE_TEMPLATE/` holds the course issue templates.
 - Follow `CODE_OF_CONDUCT.md` when contributing. Follow `SECURITY.md` for private vulnerability reports; do not post them in public issues.
 
 ## Course structure
@@ -64,7 +64,7 @@ Check heading order, table columns, links, images and alt text in the rendered p
 ## Continuous integration and pull requests
 
 - `.github/workflows/validate-course.yml` runs the course tests on pull requests, pushes to `main` and manual dispatch. Keep repository permissions read-only (`contents: read`). Validation must not publish, translate content or depend on service secrets.
-- `.github/workflows/co-op-translator.yml` runs on pushes to `main`. Leave translation output to that workflow. Do not run it to validate an English edit.
-- `.github/workflows/deploy.yaml` handles pushes to `main` that change `README.md`. `.github/workflows/jekyll-gh-pages.yml` handles pushes to `main` and manual dispatch. Neither is needed for local preview.
+- `.github/workflows/jekyll-gh-pages.yml` publishes the Docsify site to GitHub Pages on pushes to `main` and manual dispatch. On pull requests it only builds the site, so Jekyll errors (for example, a stray `{{` or `{%` in Markdown) fail before merge. Only its deploy job has Pages write and OIDC permissions. It isn't needed for local preview.
+- No workflow here translates content. Don't add one, and don't edit generated translation output by hand.
 
 Use a feature branch and a pull request rather than pushing to `main`. Use a descriptive title such as `Update: Module 8 - Explain document access` or `Docs: Clarify study guide checkpoints`. Summarize the learner-facing change and checks run. Review the diff for unintended generated files and request at least one maintainer review for accuracy, accessibility and vendor neutrality.
