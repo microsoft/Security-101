@@ -18,6 +18,7 @@ from course_checks import (
     numbered_pages,
     page_structure_problems,
     read_text,
+    resolve,
 )
 
 README = REPO_ROOT / "README.md"
@@ -44,32 +45,27 @@ class CourseNavigationTests(unittest.TestCase):
                 )
             )
 
-    def test_quiz_pages_do_not_link_to_retired_forms(self):
-        problems = []
+    def test_quizzes_keep_external_links_in_optional_further_reading(self):
         for page in self.quizzes:
-            forms_links = [
-                link
-                for link in markdown_links(REPO_ROOT / page.name)
-                if not link.is_image
-                and "forms.office.com" in link.target.lower()
-            ]
-            if forms_links:
-                problems.append(f"{page.name} still links to Microsoft Forms")
-        if problems:
-            self.fail(
-                format_report(
-                    "Some quiz pages still link to retired Microsoft Forms quizzes:",
-                    problems,
-                    "keep the self-check on the course page and remove retired Forms links.",
-                )
-            )
+            path = REPO_ROOT / page.name
+            lines = read_text(path).splitlines()
+            for link in markdown_links(path):
+                if resolve(link.target, link.source).kind == "external":
+                    with self.subTest(page=page.name, line=link.line):
+                        self.assertTrue(
+                            lines[link.line - 1].startswith("**Further reading:**"),
+                            "Keep the quiz on this page. Put optional external resources on the "
+                            "'**Further reading:**' line.",
+                        )
 
-    def test_module_9_quiz_is_an_offline_self_check(self):
-        page = REPO_ROOT / "9.4 End of module quiz.md"
-        text = read_text(page)
-        self.assertIn("## Choose the best response", text)
-        self.assertIn("## Answers and feedback", text)
-        self.assertEqual(len(re.findall(r"^### \d+\.", text, re.MULTILINE)), 8)
+    def test_every_quiz_has_questions_and_worked_answers_on_the_page(self):
+        for page in self.quizzes:
+            with self.subTest(page=page.name):
+                text = read_text(REPO_ROOT / page.name)
+                questions = re.findall(r"^### (?:Question )?\d+\b", text, re.MULTILINE)
+                answers = re.findall(r"^(?:\d+\. )?\*\*[A-D]\.", text, re.MULTILINE)
+                self.assertEqual(len(questions), 8 if page.module == 9 else 10)
+                self.assertEqual(len(answers), len(questions), "Include feedback for every question.")
 
     def test_readme_links_to_every_numbered_page(self):
         missing = missing_page_links(README, self.pages)
