@@ -38,7 +38,7 @@ Keep root lesson filenames in the form `[module].[lesson] [Title].md`, including
 5. Prefer primary sources such as Microsoft Learn for further reading. Keep product-specific examples optional and teach the principle before naming a tool.
 6. Check that each quiz and checkpoint covers material taught in the module. Explain why a worked answer fits the scenario, not just which choice is correct.
 
-Use one `#` title, `##` sections and `###` subsections. Use standard Markdown lists and tables, descriptive link text and fenced code blocks with language identifiers. For lesson links use `https://github.com/microsoft/Security-101/blob/main/` followed by the exact filename with spaces encoded as `%20`. Link original images with relative paths and meaningful alt text, for example `![Network boundaries between visitors and staff](images/filename.png)`.
+Use one `#` title, `##` sections and `###` subsections. Use standard Markdown lists and tables, descriptive link text and fenced code blocks with language identifiers. For lesson links in the English source, use a relative path with the exact filename and spaces encoded as `%20`, for example `./1.5%20Zero%20trust.md`. In translated pages, lesson links must open the page in the same language folder, `translations/{lang}/`, not the English page in the repository root. Relative links do this without rewriting; absolute `https://github.com/microsoft/Security-101/blob/main/` links do not. Link original images with relative paths and meaningful alt text, for example `![Network boundaries between visitors and staff](images/filename.png)`.
 
 ## Local validation
 

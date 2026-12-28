@@ -6,12 +6,12 @@ Updates appear newest first. Related edits are grouped together. For individual 
 
 ## Unreleased - Agent security and offline quizzes
 
-[PR #89](https://github.com/microsoft/Security-101/pull/89) adds Module 9 and brings the English course to **27 lessons and nine quizzes**. If you finished Module 8, continue with [9.1 Agent identity and access](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md).
+[PR #89](https://github.com/microsoft/Security-101/pull/89) adds Module 9 and brings the English course to **27 lessons and nine quizzes**. If you finished Module 8, continue with [9.1 Agent identity and access](./9.1%20Agent%20identity%20and%20access.md).
 
 - **Agent identity:** Distinguish what a person may do from what an agent may do on that person's behalf. Practise limiting access and removing it when a task ends.
 - **Tool security:** Trace a request through a Model Context Protocol (MCP) server. Decide who checks the caller, the requested action and the data it can reach.
 - **Runtime governance:** Use the library's email workflow to see where Agent Hooks, the Agent Control Specification and Microsoft's Agent Governance Toolkit fit. Compare an approval decision with evidence that a message actually went out.
-- **Practice:** Added an eight-question [Module 9 quiz](https://github.com/microsoft/Security-101/blob/main/9.4%20End%20of%20module%20quiz.md), a ninth checkpoint and an agent identity check in the [library project](./study_guide.md#capstone-a-community-library-ai-assistant).
+- **Practice:** Added an eight-question [Module 9 quiz](./9.4%20End%20of%20module%20quiz.md), a ninth checkpoint and an agent identity check in the [library project](./study_guide.md#capstone-a-community-library-ai-assistant).
 - **Quiz access:** Removed the broken external quiz links from Modules 1-8. All 88 questions and their explanations are on the nine English quiz pages. No sign-in or submission is required.
 - **Course checks:** Updated navigation checks for all 36 numbered pages. The checks now look for questions and answers on each quiz page and keep external links in optional reading.
 

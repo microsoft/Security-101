@@ -28,57 +28,57 @@ Keep your decisions together. You'll use them to design the [library assistant](
 
 Learn why public information still needs protection. The **CIA triad** asks whether information stays private when necessary (confidentiality), remains accurate and unaltered by unauthorized changes (integrity), and is accessible when needed (availability).
 
-Read [1.1 The CIA triad](https://github.com/microsoft/Security-101/blob/main/1.1%20The%20CIA%20triad%20and%20other%20key%20concepts.md), [1.2 Common cybersecurity threats](https://github.com/microsoft/Security-101/blob/main/1.2%20Common%20cybersecurity%20threats.md), and [1.3 Risk management](https://github.com/microsoft/Security-101/blob/main/1.3%20Understanding%20risk%20management.md). Then see how teams divide the work in [1.4 Security practices and documentation](https://github.com/microsoft/Security-101/blob/main/1.4%20Security%20practices%20and%20documentation.md), [1.5 Zero Trust](https://github.com/microsoft/Security-101/blob/main/1.5%20Zero%20trust.md), and [1.6 Shared responsibility](https://github.com/microsoft/Security-101/blob/main/1.6%20Shared%20responsibility%20model.md).
+Read [1.1 The CIA triad](./1.1%20The%20CIA%20triad%20and%20other%20key%20concepts.md), [1.2 Common cybersecurity threats](./1.2%20Common%20cybersecurity%20threats.md), and [1.3 Risk management](./1.3%20Understanding%20risk%20management.md). Then see how teams divide the work in [1.4 Security practices and documentation](./1.4%20Security%20practices%20and%20documentation.md), [1.5 Zero Trust](./1.5%20Zero%20trust.md), and [1.6 Shared responsibility](./1.6%20Shared%20responsibility%20model.md).
 
-**Checkpoint 1:** The website works, but someone changed Saturday's opening time without permission. Which security goal failed? Who should check the published time if another company hosts the site? [1.7 Module 1 quiz](https://github.com/microsoft/Security-101/blob/main/1.7%20End%20of%20module%20quiz.md)
+**Checkpoint 1:** The website works, but someone changed Saturday's opening time without permission. Which security goal failed? Who should check the published time if another company hosts the site? [1.7 Module 1 quiz](./1.7%20End%20of%20module%20quiz.md)
 
 ### 2. Identity and access management
 
 Think of a library card. Checking that it belongs to you is **authentication**. Deciding whether you can edit the catalog is **authorization**. Identity and access management (IAM) covers both decisions.
 
-Read [2.1 IAM key concepts](https://github.com/microsoft/Security-101/blob/main/2.1%20IAM%20key%20concepts.md), [2.2 IAM and Zero Trust](https://github.com/microsoft/Security-101/blob/main/2.2%20IAM%20zero%20trust%20architecture.md), and [2.3 IAM capabilities](https://github.com/microsoft/Security-101/blob/main/2.3%20IAM%20capabilities.md).
+Read [2.1 IAM key concepts](./2.1%20IAM%20key%20concepts.md), [2.2 IAM and Zero Trust](./2.2%20IAM%20zero%20trust%20architecture.md), and [2.3 IAM capabilities](./2.3%20IAM%20capabilities.md).
 
-**Checkpoint 2:** A volunteer signs in to update the opening hours for one week. What access should they get, and when should it end? [2.4 Module 2 quiz](https://github.com/microsoft/Security-101/blob/main/2.4%20End%20of%20module%20quiz.md)
+**Checkpoint 2:** A volunteer signs in to update the opening hours for one week. What access should they get, and when should it end? [2.4 Module 2 quiz](./2.4%20End%20of%20module%20quiz.md)
 
 ### 3. Network security
 
 Trace the path from a visitor's phone to the public website. **Encryption** protects information as it travels. **Segmentation** separates parts of the network so a visitor's device can't freely reach staff systems.
 
-Read [3.1 Networking key concepts](https://github.com/microsoft/Security-101/blob/main/3.1%20Networking%20key%20concepts.md), [3.2 Networking and Zero Trust](https://github.com/microsoft/Security-101/blob/main/3.2%20Networking%20zero%20trust%20architecture.md), and [3.3 Network security capabilities](https://github.com/microsoft/Security-101/blob/main/3.3%20Network%20security%20capabilities.md).
+Read [3.1 Networking key concepts](./3.1%20Networking%20key%20concepts.md), [3.2 Networking and Zero Trust](./3.2%20Networking%20zero%20trust%20architecture.md), and [3.3 Network security capabilities](./3.3%20Network%20security%20capabilities.md).
 
-**Checkpoint 3:** The website uses an encrypted connection. Does that make it safe for guest Wi-Fi users to connect directly to the staff database? Draw one allowed path and one blocked path. [3.4 Module 3 quiz](https://github.com/microsoft/Security-101/blob/main/3.4%20End%20of%20module%20quiz.md)
+**Checkpoint 3:** The website uses an encrypted connection. Does that make it safe for guest Wi-Fi users to connect directly to the staff database? Draw one allowed path and one blocked path. [3.4 Module 3 quiz](./3.4%20End%20of%20module%20quiz.md)
 
 ### 4. Security operations
 
 The security operations (SecOps) team investigates warnings. A **log** records an event. An **alert** calls attention to something worth investigating, but doesn't prove that anyone saw private data.
 
-Read [4.1 SecOps key concepts](https://github.com/microsoft/Security-101/blob/main/4.1%20SecOps%20key%20concepts.md), [4.2 SecOps and Zero Trust](https://github.com/microsoft/Security-101/blob/main/4.2%20SecOps%20zero%20trust%20architecture.md), and [4.3 SecOps capabilities](https://github.com/microsoft/Security-101/blob/main/4.3%20SecOps%20capabilities.md).
+Read [4.1 SecOps key concepts](./4.1%20SecOps%20key%20concepts.md), [4.2 SecOps and Zero Trust](./4.2%20SecOps%20zero%20trust%20architecture.md), and [4.3 SecOps capabilities](./4.3%20SecOps%20capabilities.md).
 
-**Checkpoint 4:** An alert reports repeated attempts to read staff notes. What evidence would help distinguish a blocked request from a disclosure without copying the notes? [4.4 Module 4 quiz](https://github.com/microsoft/Security-101/blob/main/4.4%20End%20of%20module%20quiz.md)
+**Checkpoint 4:** An alert reports repeated attempts to read staff notes. What evidence would help distinguish a blocked request from a disclosure without copying the notes? [4.4 Module 4 quiz](./4.4%20End%20of%20module%20quiz.md)
 
 ### 5. Application security
 
 Application security (AppSec) starts with the rules a service must enforce. Checking whether a document number has the right format is different from checking whether the visitor may read that document.
 
-Read [5.1 AppSec key concepts](https://github.com/microsoft/Security-101/blob/main/5.1%20AppSec%20key%20concepts.md) and [5.2 AppSec capabilities](https://github.com/microsoft/Security-101/blob/main/5.2%20AppSec%20key%20capabilities.md).
+Read [5.1 AppSec key concepts](./5.1%20AppSec%20key%20concepts.md) and [5.2 AppSec capabilities](./5.2%20AppSec%20key%20capabilities.md).
 
-**Checkpoint 5:** The visitor's screen hides the staff notes button. Where else should the library check permissions, and why? [5.3 Module 5 quiz](https://github.com/microsoft/Security-101/blob/main/5.3%20End%20of%20module%20quiz.md)
+**Checkpoint 5:** The visitor's screen hides the staff notes button. Where else should the library check permissions, and why? [5.3 Module 5 quiz](./5.3%20End%20of%20module%20quiz.md)
 
 ### 6. Infrastructure security
 
 Now look at the server running the application. A **patch** is a software update that fixes a problem. **Hardening** means reducing unnecessary exposure, for example by turning off unused services.
 
-Read [6.1 Infrastructure security key concepts](https://github.com/microsoft/Security-101/blob/main/6.1%20Infrastructure%20security%20key%20concepts.md) and [6.2 Infrastructure security capabilities](https://github.com/microsoft/Security-101/blob/main/6.2%20Infrastructure%20security%20capabilities.md).
+Read [6.1 Infrastructure security key concepts](./6.1%20Infrastructure%20security%20key%20concepts.md) and [6.2 Infrastructure security capabilities](./6.2%20Infrastructure%20security%20capabilities.md).
 
-**Checkpoint 6:** A server needs a security update. What should the team do before and after the update to keep the opening hours available? [6.3 Module 6 quiz](https://github.com/microsoft/Security-101/blob/main/6.3%20End%20of%20module%20quiz.md)
+**Checkpoint 6:** A server needs a security update. What should the team do before and after the update to keep the opening hours available? [6.3 Module 6 quiz](./6.3%20End%20of%20module%20quiz.md)
 
 ### 7. Data security
 
 **Classification** labels data by how much protection it needs. **Retention** sets how long to keep it. A visitor's question may contain personal details even if the answer is public.
 
-Read [7.1 Data security key concepts](https://github.com/microsoft/Security-101/blob/main/7.1%20Data%20security%20key%20concepts.md) and [7.2 Data security capabilities](https://github.com/microsoft/Security-101/blob/main/7.2%20Data%20security%20capabilities.md).
+Read [7.1 Data security key concepts](./7.1%20Data%20security%20key%20concepts.md) and [7.2 Data security capabilities](./7.2%20Data%20security%20capabilities.md).
 
-**Checkpoint 7:** Classify the opening hours and the staff notes. If the library only wants to count questions about hours, does it need to keep complete conversations? [7.3 Module 7 quiz](https://github.com/microsoft/Security-101/blob/main/7.3%20End%20of%20module%20quiz.md)
+**Checkpoint 7:** Classify the opening hours and the staff notes. If the library only wants to count questions about hours, does it need to keep complete conversations? [7.3 Module 7 quiz](./7.3%20End%20of%20module%20quiz.md)
 
 ### 8. AI security
 
@@ -86,11 +86,11 @@ A **large language model (LLM)** generates text by predicting the next piece of 
 
 An **AI agent** can also request actions through tools. **Prompt injection** happens when input tries to redirect the model, either directly in a question or indirectly through material it reads. Treat that text as untrusted. The application must check document access before passing information to the model and independently authorize each tool action before it runs.
 
-Read [8.1 AI security key concepts](https://github.com/microsoft/Security-101/blob/main/8.1%20AI%20security%20key%20concepts.md), [8.2 AI security capabilities](https://github.com/microsoft/Security-101/blob/main/8.2%20AI%20security%20capabilities.md), and [8.3 Responsible AI](https://github.com/microsoft/Security-101/blob/main/8.3%20Responsible%20AI.md).
+Read [8.1 AI security key concepts](./8.1%20AI%20security%20key%20concepts.md), [8.2 AI security capabilities](./8.2%20AI%20security%20capabilities.md), and [8.3 Responsible AI](./8.3%20Responsible%20AI.md).
 
 The application running the agent is its **host**. An **agent hook** gives the host a place to check a rule while the agent runs, for example at input, a model call, a tool call or output. A **runtime policy**, sometimes called a guardrail, says what to do there. It might allow a request, warn the user, deny the request or escalate it to a person for review. The host enforces the decision.
 
-**Checkpoint 8:** A public flyer contains a direction to send an email. Does permission to read the flyer authorize the assistant to send it? What if the assistant cites the flyer? At which hook should the host stop an unapproved email and refer it to a librarian? [8.4 Module 8 quiz](https://github.com/microsoft/Security-101/blob/main/8.4%20End%20of%20module%20quiz.md)
+**Checkpoint 8:** A public flyer contains a direction to send an email. Does permission to read the flyer authorize the assistant to send it? What if the assistant cites the flyer? At which hook should the host stop an unapproved email and refer it to a librarian? [8.4 Module 8 quiz](./8.4%20End%20of%20module%20quiz.md)
 
 **Module 8 further learning:** The open-source [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) (MIT license) illustrates how Agent Hooks define **where** checks happen and the [Agent Control Specification](https://github.com/microsoft/agent-governance-toolkit/blob/main/docs/packages/agent-control-specification.md) describes **how** to evaluate policy. No installation is needed.
 
@@ -98,9 +98,9 @@ The application running the agent is its **host**. An **agent hook** gives the h
 
 An **agent identity** identifies the software making a request; a user's identity may also be recorded when the agent acts on that user's behalf. Neither identity grants access by itself. Each service must check the requested resource and action.
 
-Read [9.1 Agent identity and access](https://github.com/microsoft/Security-101/blob/main/9.1%20Agent%20identity%20and%20access.md), [9.2 Securing agent tools and MCP](https://github.com/microsoft/Security-101/blob/main/9.2%20Securing%20agent%20tools%20and%20MCP.md), and [9.3 Runtime governance and open standards](https://github.com/microsoft/Security-101/blob/main/9.3%20Runtime%20governance%20and%20open%20standards.md). You'll distinguish identity from permission, trace a request to an MCP server and see how a host enforces a policy decision.
+Read [9.1 Agent identity and access](./9.1%20Agent%20identity%20and%20access.md), [9.2 Securing agent tools and MCP](./9.2%20Securing%20agent%20tools%20and%20MCP.md), and [9.3 Runtime governance and open standards](./9.3%20Runtime%20governance%20and%20open%20standards.md). You'll distinguish identity from permission, trace a request to an MCP server and see how a host enforces a policy decision.
 
-**Checkpoint 9:** The visitor assistant has permission to read the public hours notice. Its identity can also call a send-email tool, but no librarian has approved the message. Should the email be sent? What should the host record, and what must happen if the policy service is unavailable? [9.4 Module 9 quiz](https://github.com/microsoft/Security-101/blob/main/9.4%20End%20of%20module%20quiz.md)
+**Checkpoint 9:** The visitor assistant has permission to read the public hours notice. Its identity can also call a send-email tool, but no librarian has approved the message. Should the email be sent? What should the host record, and what must happen if the policy service is unavailable? [9.4 Module 9 quiz](./9.4%20End%20of%20module%20quiz.md)
 
 **Module 9 further learning:** The [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) Quick Start demonstrates applying a policy to tool calls. The open [Agent Hooks](https://github.com/responsibleai/agent-hooks) and [Agent Control Specification](https://github.com/responsibleai/agent-control-spec) provide reusable contracts; hosts still have to enforce and test them. For a practical example, explore the toolkit's [Foundry AI Gateway policy decision point sample](https://github.com/microsoft/agent-governance-toolkit/tree/main/examples/foundry-ai-gateway-pdp). [Forged with Foundry](https://github.com/doruit/forged-with-foundry) is a supplementary set of governance exercises and reference implementations.
 
